@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "GestorHumano PRO",
+    "slug": "gestorhumano-pro",
+    "version": "1.0.0",
+    "scheme": "gestorhumano",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#050711",
+    "primaryColor": "#0066FF",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#050711"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "co.sena.gestorhumano"
+    },
+    "android": {
+      "package": "co.sena.gestorhumano",
+      "adaptiveIcon": {
+        "backgroundColor": "#050711",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser"
+    ]
+  }
+}
